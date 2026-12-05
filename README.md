@@ -4,8 +4,6 @@
 ## Sobre mi:
 
 Soy estudiante del Tec.
-- 🌱 Estoy aprendiendo...
-  - HTML
 - 🎮 Juego videojuegos, 🎵 escucho música.
 - 📫 Puedes contactarme al: <a href="lacayopicado@gmail.com">lacayopicado@gmail.com</a>
 
@@ -28,20 +26,6 @@ Soy estudiante del Tec.
 
 
 </span>
-
-## Mis logros:
-- 🥉Medalla de bronce 2023 en OCI.
-- 🥉Medalla de bronce 2024 en OCI.
-- 🥇Primer lugar en INNOW INTEL 2024.
-- 🏆Primer lugar en NI Challenge.
-- 🥈Segundo lugar en Minecraft Challenge 2023.
-- 🥇Primer lugar en Minecraft Challenge 2024.
-- 🥈Segundo lugar en Robotifest Nao V6 2023.
-- 🏅Mención de honor en OCAA 2024.
-- 🥉Medalla de bronce en Canguro matématico 2024.
-- 🥈Segundo lugar en Data Challenge 2024.
-- 🏅Finalista en Samsung Solve for Tomorrow 2024.
-
 
 ## Mis redes sociales:
 
