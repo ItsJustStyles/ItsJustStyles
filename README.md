@@ -5,7 +5,6 @@
 
 Soy estudiante del Tec.
 - 🎮 Juego videojuegos, 🎵 escucho música.
-- 📫 Puedes contactarme al: <a href="lacayopicado@gmail.com">lacayopicado@gmail.com</a>
 
 ## Mis habilidades:
 
